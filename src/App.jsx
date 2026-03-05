@@ -29,7 +29,11 @@ function App() {
     }
   }, []);
 
+<<<<<<< HEAD
   // 2. CHECK AUTH STATE - FIXED REDIRECT LOOP
+=======
+  // 2. CHECK AUTH STATE
+>>>>>>> 8cb9e6983407e85ae3bf53fe28a07a866e070ce5
   useEffect(() => {
     const unsubscribe = onAuthStateChanged(auth, async (currentUser) => {
       if (currentUser) {
@@ -55,7 +59,11 @@ function App() {
     });
 
     return () => unsubscribe();
+<<<<<<< HEAD
   }, []); // Removed navigate dependency since we're not using navigation
+=======
+  }, []);
+>>>>>>> 8cb9e6983407e85ae3bf53fe28a07a866e070ce5
 
   // 3. TELEGRAM MAIN BUTTON LOGIC
   const handleSaveProfile = useCallback(async () => {
